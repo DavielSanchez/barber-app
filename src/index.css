@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@theme {
+    --color-primary: var(--primary);
+    --color-primary-hover: var(--primary-hover);
+    --color-bg: var(--bg);
+    --color-surface: var(--surface);
+    --color-text-main: var(--text-main);
+    --color-text-muted: var(--text-muted);
+    --color-success: #10b981;
+    --color-error: #ef4444;
+    --radius-ui: var(--radius);
+    --border-main: var(--border);
+}
+
+:root,
+ :root[data-theme='midnight'] {
+    --bg: #0f1115;
+    --surface: #1c1f26;
+    --primary: #d4af37;
+    --primary-hover: #b8962e;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --radius: 12px;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+:root[data-theme='cyber'] {
+    --bg: #05070a;
+    --surface: #0f172a;
+    --primary: #00f0ff;
+    --primary-hover: #00d8e6;
+    --text-main: #ffffff;
+    --text-muted: #94a3b8;
+    --radius: 4px;
+    --border: rgba(0, 240, 255, 0.2);
+}
+
+:root[data-theme='vintage'] {
+    --bg: #1a1714;
+    --surface: #26211e;
+    --primary: #e2725b;
+    --primary-hover: #c96551;
+    --text-main: #f5f5dc;
+    --text-muted: #a89f91;
+    --radius: 20px;
+    --border: rgba(226, 114, 91, 0.15);
+}
+
+@layer base {
+    body {
+        @apply bg-bg text-text-main transition-colors duration-300 antialiased overflow-x-hidden;
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+}
